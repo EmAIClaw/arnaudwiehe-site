@@ -242,7 +242,7 @@ export default function Home() {
                 <div key={i} className="engagement-row">
                   <span className="engagement-row-year">{event.year}</span>
                   <div className="engagement-row-details">
-                    <h4 className="engagement-row-name">{event.name}</h4>
+                    <h3 className="engagement-row-name">{event.name}</h3>
                     <p className="engagement-row-meta">{event.location} · {event.topic}</p>
                   </div>
                   <Link href={`/speaking/${event.slug}`} className="engagement-row-link">
