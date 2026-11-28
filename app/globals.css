@@ -4663,6 +4663,11 @@ p {
   text-align: center;
 }
 
+/* Contact page needs extra top padding to clear the fixed navbar */
+.contact-header {
+  padding-top: 6rem;
+}
+
 .about-header-inner {
   max-width: var(--container-narrow);
   margin: 0 auto;

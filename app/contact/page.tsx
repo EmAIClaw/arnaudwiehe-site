@@ -32,7 +32,7 @@ export default function ContactPage() {
       <BreadcrumbJsonLd />
       <Nav />
 
-      <header className="articles-header">
+      <header className="articles-header contact-header">
         <h1>Get in Touch</h1>
         <p className="subtitle">
           For speaking inquiries, consulting, collaboration, or questions about AI governance.
