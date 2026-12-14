@@ -121,7 +121,6 @@ function SpeakingListItem({ event }: { event: ReturnType<typeof getAllSpeakingEv
     <div className="speaking-list-item">
       <div className="speaking-list-meta">
         <span className="speaking-list-year">{event.dateFormatted}</span>
-        <span>{event.status === 'upcoming' ? 'Upcoming' : 'Past'}</span>
         <span className="speaking-list-location">{event.location}</span>
         <span className="speaking-list-category">{event.category}</span>
       </div>

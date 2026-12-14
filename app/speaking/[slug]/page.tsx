@@ -136,7 +136,6 @@ export default async function SpeakingEventPage({ params }: Props) {
           <div className="speaking-event-hero-meta">
             <span className="speaking-event-hero-category">{event.category}</span>
             <span className="speaking-event-hero-year">{event.dateFormatted}</span>
-            <span className="speaking-event-status">{event.status === 'upcoming' ? 'Upcoming' : 'Past'}</span>
             <span className="speaking-event-hero-location">{event.location}</span>
           </div>
           <h1 className="speaking-event-hero-title">{event.name}</h1>
