@@ -4915,6 +4915,31 @@ p {
   color: var(--gold);
 }
 
+/* Hero certification badges */
+.hero-certifications {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  margin: 0 auto 12px;
+}
+
+.hero-certification {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--gold-light);
+  font-size: 0.75rem;
+  font-weight: var(--weight-medium);
+}
+
+.hero-certification img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
 /* Hero credentials sub-row */
 .hero-credentials-sub {
   font-family: var(--font-body);

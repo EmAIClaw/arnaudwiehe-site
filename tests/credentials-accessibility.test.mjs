@@ -4,7 +4,7 @@ import fs from 'node:fs'
 
 test('hero certification list uses opaque existing gold rather than translucent text', () => {
   const css = fs.readFileSync('app/globals.css', 'utf8')
-  const block = css.match(/\.hero-credentials-sub\s*\{([^}]+)\}/)[1]
+  const block = css.match(/\.hero-certification\s*\{([^}]+)\}/)[1]
   assert.match(block, /color:\s*var\(--gold-light\)\s*;/)
 })
 

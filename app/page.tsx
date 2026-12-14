@@ -4,6 +4,7 @@ import Nav from '../components/Nav'
 import { buildPageMetadata, siteUrl } from './metadata'
 import { books } from './books/data'
 import { bookSchema } from './books/schema'
+import { certifications } from './certifications'
 
 export const metadata = buildPageMetadata({
   title: 'Arnaud Wiehe | AI & Emerging Tech Strategist',
@@ -140,9 +141,15 @@ export default function Home() {
             <h2 className="hero-credentials-heading">
               Author of 3 books · International speaker
             </h2>
-            <p className="hero-credentials-sub">
-              CISSP, CCSP, CISM, CISA, CIPP/E, AIGP, CFE
-            </p>
+            <div className="hero-certifications" aria-label="Certifications">
+              {certifications.map((cert) => (
+                <div key={cert.name} className="hero-certification">
+                  <Image src={cert.src} alt="" width={64} height={64} />
+                  <span>{cert.name}</span>
+                </div>
+              ))}
+            </div>
+
           </div>
         </div>
       </section>
